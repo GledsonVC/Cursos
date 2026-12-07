@@ -3,25 +3,38 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Document</title>
+        <title>Fundo fixo de tela</title>
         <style>
             body {
                 height: 100vh;
+                /*
                 background-color: black;
                 background-image: url("./imagens/wallpaper002.jpg");
-                background-position: center top;
+                background-position: center center;
                 background-repeat: no-repeat;
                 background-size: cover;
+                background-attachment: fixed; */
+                /*
+                    shorthand -background
+                    color > image > position > repeat >[size] > attachment
+                */
+                background: black url("./imagens/wallpaper002.jpg") center
+                    center no-repeat fixed;
+                background-size: cover;
             }
-
             main {
                 background-color: white;
-                width: 400px;
+                max-width: 400px;
                 padding: 10px;
                 margin: auto;
                 border: 1px solid black;
                 border-radius: 15px;
             }
+
+            /*
+            shorthand -background
+            color > image > position > repeat > [size] > attachment
+            */
         </style>
     </head>
     <body>
@@ -39,7 +52,26 @@
                 voluptates, maiores provident possimus fugiat, tempore molestias
                 qui quis in dolore eveniet quisquam necessitatibus
                 exercitationem corporis esse. Impedit blanditiis officiis
-                aspernatur est in voluptate.
+                aspernatur est in voluptate. Lorem ipsum dolor sit amet
+                consectetur adipisicing elit. Quibusdam, impedit sit. Quo minus
+                explicabo assumenda aperiam vero, quibusdam cum dolore deleniti
+                voluptatibus illum at similique eaque exercitationem adipisci
+                sunt vitae? Lorem ipsum dolor sit amet consectetur, adipisicing
+                elit. Eveniet quisquam sed fugiat magnam corporis itaque
+                accusantium adipisci, numquam, nam aliquid totam provident
+                dolores nulla dignissimos voluptatibus asperiores quasi
+                reiciendis accusamus. Lorem ipsum dolor sit amet consectetur
+                adipisicing elit. Reiciendis cum unde nostrum amet optio
+                aspernatur perspiciatis, minima, voluptas culpa nisi maiores
+                voluptates placeat tempore? Asperiores quidem eveniet aliquid ab
+                debitis. Lorem ipsum dolor, sit amet consectetur adipisicing
+                elit. Quod repudiandae suscipit officia neque sapiente impedit
+                sed, minus quibusdam labore placeat perspiciatis, esse officiis
+                veritatis tempore debitis quidem, voluptatum commodi corrupti.
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                Suscipit nulla minus assumenda perspiciatis consectetur mollitia
+                iste, deleniti, cupiditate hic quas officiis accusantium dolorum
+                unde maiores quos a? Aliquam, repudiandae repellat!
             </p>
         </main>
     </body>
