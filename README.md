@@ -6,11 +6,9 @@ Curso de várias fontes feitos.
 
 Curso feito de Python PensarCurso
 
-## CursoEmVideo [![HTML](https://skillicons.dev/icons?i=html)](https://github.com/GledsonVC/Cursos/tree/main/CursoEmVideo)[![CSS](https://skillicons.dev/icons?i=css)](https://github.com/GledsonVC/Cursos/tree/main/CursoEmVideo)[![Git](https://skillicons.dev/icons?i=git)](https://github.com/GledsonVC/Cursos/tree/main/CursoEmVideo)[![Github](https://skillicons.dev/icons?i=github)](https://github.com/GledsonVC/Cursos/tree/main/CursoEmVideo)
+## CursoEmVideo [![HTML](https://skillicons.dev/icons?i=html)](https://github.com/GledsonVC/Cursos/tree/main/CursoEmVideo)[![CSS](https://skillicons.dev/icons?i=css)](https://github.com/GledsonVC/Cursos/tree/main/CursoEmVideo)[![JS](https://skillicons.dev/icons?i=js)](https://github.com/GledsonVC/Cursos/tree/main/CursoEmVideo)[![Git](https://skillicons.dev/icons?i=git)](https://github.com/GledsonVC/Cursos/tree/main/CursoEmVideo)[![Github](https://skillicons.dev/icons?i=github)](https://github.com/GledsonVC/Cursos/tree/main/CursoEmVideo)[![Python](https://skillicons.dev/icons?i=python)](https://github.com/GledsonVC/Cursos/tree/main/CursoEmVideo)
 
-[![Python](https://skillicons.dev/icons?i=python)](https://github.com/GledsonVC/Cursos/tree/main/CursoEmVideo)
-
-Curso Em Vídeo de HTML CSS Git e GitHub
+Curso Em Vídeo de HTML, CSS, JS, Git, GitHub, Python
 
 ## CursoIntensivoDePython [![Python](https://skillicons.dev/icons?i=py)](https://github.com/GledsonVC/Cursos/tree/main/CursoIntensivoDePython)
 
