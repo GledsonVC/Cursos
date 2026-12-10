@@ -4,4 +4,6 @@
 
 # Curso-Git-GitHub[![Git](https://skillicons.dev/icons?i=git)](https://github.com/GledsonVC/Cursos/)[![Github](https://skillicons.dev/icons?i=github)](https://github.com/GledsonVC/Cursos/)
 
+# Curso-de-Python[![Git](https://skillicons.dev/icons?i=python)](https://github.com/GledsonVC/Cursos/)
+
 [Link youtube @cursoemvideo](https://www.youtube.com/@cursoemvideo/)
