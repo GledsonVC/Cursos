@@ -1,14 +1,14 @@
 # igual 20 vezes em print
 print('='*20)
 
-#Print 1 irá aparecer o nome em 20 caracteres
-#print 2 irá aparecer o nome em 20 caracteres porem ele no final
-#print 3 irá aparecer o nome em 20 caracteres porem ele no inicio
-#print 4 irá aparecer o nome em 20 caracteres porem ele centralizado
 nome = input('Qual é o seu nome? ')
+#Print irá aparecer o nome em 20 caracteres
 print('Prazem em te conhecer {:20}!'.format(nome))
+#print irá aparecer o nome em 20 caracteres porem ele no final
 print('Prazer em te conhecer {:>20}!'.format(nome))
+#print irá aparecer o nome em 20 caracteres porem ele no inicio
 print('Prazer em te conhecer {:<20}!'.format(nome))
+#print irá aparecer o nome em 20 caracteres porem ele centralizado
 print('Prazer em te conhecer {:^20}!'.format(nome))
 
 # Operando valores
@@ -34,9 +34,8 @@ print('o resto da divisão é: {}'.format(rd))
 print('a divisão inteiro é: {}'.format(di))
 # print  mostra a variavel da potenciação
 print('o exponencial é: {}'.format(e))
-# print  mostra a variavel da tudo em um print só
-print('a soma é {}, o produto é {}, a divisão é {}, o resto da divisão é {}, divisão inteira {} e potencia {}'
-      .format(s, m, d, rd, di, e))
+# print  mostra a todas as variaveis em um print só
+print('a soma é {}, o produto é {}, a divisão é {}, o resto da divisão é {}, divisão inteira {} e potencia {}'.format(s, m, d, rd, di, e))
 # print  mostra a variavel da divisão com apenas 3 casas decimais
 print('a divisão com três casas decimais é: {:.3f}'.format(d))
 # dois print sem quebra de linha no primeiro print invertendo as variáveis
