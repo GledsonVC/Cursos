@@ -28,6 +28,8 @@ import math
 from math import sqrt
 	terá apenas a funcionalidade da raiz quadrada
 	sqrt(variavel)
+pode conectar mais de uma função da mesma biblioteca ex:
+	from math import ceil, sqrt
 	
 OBS: 
 	para comentár várias coisas coloque 3 aspas e no final do comentário mais 3 aspas, ex:
