@@ -130,7 +130,6 @@ tempo = int(input('Quantos anos tem seu carro?'))
 print('Carro novo' if tempo <= 3 else 'Carro velho')
 print('--Fim--')
 
-
 Cores em terminais:
 OBS: segue o código ansi
 \033[Style;text;backm no python será assim ex:
