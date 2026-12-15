@@ -7,9 +7,9 @@ print('Dezena de {} é {}'.format(numero, ((numero // 10) % 10)))
 print('Centena de {} é {}'.format(numero, ((numero // 100)) % 10))
 print('Milhar de {} é {}'.format(numero, ((numero // 1000) % 10)))
 
-# String
+# String porem dá erro se não for milhar
 numero = str(input('Digite um número: '))
-print('Unidade de {} é {}'.format(numero, (numero[-1])))
-print('Dezena de {} é {}'.format(numero, (numero[-2])))
-print('Centena de {} é {}'.format(numero, (numero[-3])))
-print('Milhar de {} é {}'.format(numero, (numero[-4])))
+print('Unidade de {} é {}'.format(numero, (numero[3])))
+print('Dezena de {} é {}'.format(numero, (numero[2])))
+print('Centena de {} é {}'.format(numero, (numero[1])))
+print('Milhar de {} é {}'.format(numero, (numero[0])))
