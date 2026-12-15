@@ -20,9 +20,9 @@ print('\n\n')
 
 #Exemplo criando variável formando biblioteca
 cores = {'limpa': '\033[m',
-         'azul': '\033[33m',
+         'azul': '\033[34m',
          'vermelho': '\033[31m',
-         'pretoEBranco': '\033[7:30m'}
+         'pretoEBranco': '\033[7;30m'}
 nome1 = 'Gledson'
 nome2 = 'Ellen'
 nome3 = 'Luan'
