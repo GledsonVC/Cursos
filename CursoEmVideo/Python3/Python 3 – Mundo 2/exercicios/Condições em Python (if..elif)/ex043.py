@@ -7,7 +7,7 @@
 # - Acima de 40: Obesidade Mórbida
 peso = float(input('Qual é o seu peso? (Kg) '))
 altura = float(input('Qual é a sua altura? (m) '))
-imc = peso / (altura ** 2)
+imc = peso / (altura ** 2) # Formula pesquisada atualmente
 print('O IMC da pessoa é de {:.1f}'.format(imc))
 if imc < 18.5:
     print('Abaixo do peso')

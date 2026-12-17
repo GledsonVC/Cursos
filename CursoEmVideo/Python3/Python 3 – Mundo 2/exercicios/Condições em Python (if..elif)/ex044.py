@@ -20,10 +20,13 @@ elif forma == 3:
     parcela = 2
     print('Sua compra será parcelada em 2x de R${:.2f} sem juros'.format(total/parcela))
 elif forma == 4:
-    parcela = int(input('Quantas parcelas?'))
+    parcela = int(input('Quantas parcelas? '))
     total = preco + (preco *(20/100))
-    print('Sua compra será parcelada em {}x de R${:.2f} COM JUROS'.format(parcela, total/parcela))
+    print('Sua compra será parcelada em {}x de R${:.2f} COM JUROS de 20% do total'.format(parcela, total/parcela))
 else:
     total = preco
     print('Opção inválida de pagamento, tente novamente')
-print('Sua compra é de R${:.2f} vai custar R${:.2f} no final.'.format(preco, total))
+print('''
+Sua compra é de         R${:.2f}
+(-)desconto/(+)juros    R${:.2f}
+Total final:            R${:.2f}'''.format(preco, total - preco,total))

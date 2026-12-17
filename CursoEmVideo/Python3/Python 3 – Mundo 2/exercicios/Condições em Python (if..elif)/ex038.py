@@ -2,11 +2,11 @@
 # - O primeiro valor é maior
 # - O segundo valor é maior
 # - Não existe valor maior, os dois são iguais
-n1 = int(input('Digite o primeiro número inteiro: '))
-n2 = int(input('Digite o segundo número inteiro: '))
-if n1 > n2:
+numero1 = int(input('Digite o primeiro número inteiro: '))
+numero2 = int(input('Digite o segundo número inteiro: '))
+if numero1 > numero2:
     print('O primeiro valor é maior')
-elif n2 > n1:
+elif numero2 > numero1:
     print('O segundo valor é maior')
 else:
     print('Não existe valor mair, os dois são iguais')
