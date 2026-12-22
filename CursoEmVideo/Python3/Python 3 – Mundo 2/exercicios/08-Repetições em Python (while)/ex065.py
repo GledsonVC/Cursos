@@ -6,6 +6,8 @@ num = media = maior = menor = soma = cont = 0
 while sair != 'N':
     num = int(input('Digite um número: '))
     sair = str(input('Quer continuar: [S/N] ')).strip().upper()[0]
+    while (sair not in 'SN'):
+        sair = str(input('Quer continuar: [S/N] ')).strip().upper()[0]
     if(cont == 0):
         maior = menor = num
     else:
@@ -15,6 +17,5 @@ while sair != 'N':
             menor = menor
     soma += num
     cont += 1
-media = soma / cont
-print('Você digitou {} números e a média foi {}'.format(cont, media))
+print('Você digitou {} números e a média foi {}'.format(cont, soma/cont))
 print('O maior valor foi {} e o menor foi {}'.format(maior, menor))

@@ -2,12 +2,12 @@
 # O programa só vai parar quando o usuário digitar o valor 999, que é a condição de parada. No final,
 # mostre quantos números foram digitados e qual foi a soma entre eles (desconsiderando o flag).
 sair = False
-n = soma = cont = 0
+numero = soma = cont = 0
 while sair != True:
-    n = int(input('Digite um número [999 para parar]: '))
-    if n == 999:
+    numero = int(input('Digite um número [999 para parar]: '))
+    if numero == 999:
         sair = True
     else:
-        soma += n
+        soma += numero
         cont += 1
 print('Você digitou {} números e a soma entre eles foi {}.'.format(cont, soma))

@@ -6,19 +6,18 @@
 # OBS exercício 051:
 # Desenvolva um programa que leia o primeiro termo e a razão de uma PA. No final,
 # mostre os 10 primeiros termos dessa progressão.
-p = int(input('Primeiro termo: '))
-r = int(input('Razão da PA: '))
-mais = 1
-pa = p
+primeiroTermo = int(input('Primeiro termo: '))
+razao = int(input('Razão: '))
 cont = 10
-t = 10
+termos = 10
+mais = 1
 while mais != 0:
     while (cont > 0 ):
-        print('{} -> '.format(p), end='')
-        p = p + r
+        print(primeiroTermo, '->', end=' ')
+        primeiroTermo += razao
         cont -= 1
     print('Pausa')
     mais = int(input('Quantos termos você quer mostrar mais? '))
     cont = mais
-    t += mais
-print('Progressão finalizada com {} termos mostrado'.format(t))
+    termos += mais
+print('Progressão finalizada com {} termos mostrado'.format(termos))

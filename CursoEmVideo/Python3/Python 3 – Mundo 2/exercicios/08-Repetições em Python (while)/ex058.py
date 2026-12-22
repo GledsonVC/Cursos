@@ -6,19 +6,24 @@
 # e peça para o usuário tentar descobrir qual foi o número escolhido pelo computador.
 # O programa deverá escrever na tela se o usuário venceu ou perdeu.
 from random import randint
-c = randint(0, 10)
-print('Pensei em um número entre 0 e 10.')
-print('Será que você consegue advinhar qual foi?')
-palpite = int(0)
-j = int(11)
-while j != c:
-    j = int(input('Qual seu palpite?'))
-    if j > c:
+from time import sleep
+computador = randint(0, 10)  # Faz o computador pensar entre 0 e 5
+print(58 * '\033[32m=' + '\n||\033[31mVou pensar em um número entre 0 e 10. Tente advinhar...\033[32m||\n' + 58 * '=')
+jogador = int(input('\033[33mEm que número eu pensei?\033[m '))  # Jogador tenta adivinhar
+palpite = int(1)
+print('\033[7mProcessando...\033[m')
+sleep(3)
+while jogador != computador:
+    if jogador > computador:
         print('MENOS... Tente mais uma vez.')
-    if j < c:
+    if jogador < computador:
         print('MAIS... Tente mais uma vez.')
+    jogador = int(input('\033[33mTente novamente?\033[m '))  # Jogador tenta adivinhar
     palpite += 1
-print('Parabéns, você acertou mas precisou de {} palpites'.format(palpite))
+    print('\033[7mProcessando...\033[m')
+    sleep(3)
+print('\033[32mPARABÉNS! Você Acertou!, precisou de {} palpites\033[m'.format(palpite))
+
 # professor fez com while false ou true
 computador = randint(0, 10)
 acertou = False
