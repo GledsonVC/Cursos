@@ -2,21 +2,22 @@
 # A) Quantas vezes apareceu o valor 9.
 # B) Em que posição foi digitado o primeiro valor 3.
 # C) Quais foram os números pares.
-tupla = (int(input('Digite um número: ')),
-         int(input('Digite outro númeor: ')),
-         int(input('Digite mais um número: ')),
-         int(input('Digite o último número: ')))
+numeros = (
+    int(input('Digite o primeiro número: ')),
+    int(input('Digite o segundo número:: ')),
+    int(input('Digite o terceiro número: ')),
+    int(input('Digite o quarto número: ')))
 # Mostrando tupla
-print(f'Você digitou os valores {tupla}')
+print(f'Você digitou os valores {numeros}')
 # A: quantas vezes apareceu o valor 9
-print(f'O valor 9 apareceu {tupla.count(9)} vezes')
+print(f'O valor 9 apareceu {numeros.count(9)} vezes')
 # B: Em que posição foi digitado o primeiro valor 3.
-if 3 in tupla:
-    print(f'O valor 3 foi digitado na {tupla.index(3) + 1}ª posição')
+if 3 in numeros:
+    print(f'O valor 3 foi digitado na {numeros.index(3) + 1}ª posição')
 else:
     print('O valor 3 não foi digitado em nenhuma posição')
 # C: Quais foram os números pares.
 print('O valores pares digitados foram ', end='')
-for c in tupla:
-    if c % 2 == 0:
-        print(c, end=' ')
+for numero in numeros:
+    if numero % 2 == 0:
+        print(numero, end=' ')
