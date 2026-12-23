@@ -5,31 +5,32 @@ print('-='*30)
 print('VAMOS JOGAR PAR OU ÍMPAR')
 print('-='*30)
 vitoria = 0
+resultado = ''
 while True:
-    resultado = ['PAR', 'ÍMPAR']
-    maquina = randint(0, 10)
+    computador = randint(1,2)
     jogador = int(input('Diga o valor: '))
-    soma = (jogador + maquina)
+    soma = computador + jogador
     while True:
-        parimpar = str(input('Par ou Ímpar: [P/I]')).strip().upper()[0]
-        if parimpar == 'P':
-            escolha = 0
-            break
-        if parimpar == 'I':
-            escolha = 1
+        escolha = str(input('Par ou Ímpar: [P/I]')).strip().upper()[0]
+        if escolha in 'PI':
             break
     print('-'*30)
-    print(f'Você jogou {jogador} e a maquina {maquina}. Total de {soma} deu {resultado[soma%2]}')
+    print(f'Você jogou {jogador} e a computador {computador}. Total de {soma} deu', end=' ')
+    print('PAR.' if soma % 2 == 0 else 'ÍMPAR.') # escreve Par se for Par ou Impar
     print('-'*30)
-    if escolha == (soma % 2):
-        vitoria+=1
-        print('Você VENCEU!')
+    if soma % 2 == 0:
+        resultado = 'P'
     else:
-        print('VOCÊ PERDEU!')
+        resultado = 'I'
+    if escolha == resultado:
+        vitoria+=1
+        print('\033[32mVocê VENCEU!\033[m')
+    else:
+        print('\033[31mVOCÊ PERDEU!\033[m')
         break
     print('Vamos jogar novamente...')
 print('-='*30)
-print(f'GAME OVER! Você venceu {vitoria} vezes.')
+print(f'\033[31mGAME OVER!\033[m Você venceu \033[32m{vitoria}\033[m vezes.')
 
 # Maneira do professor
 print('\n\nMetodo do professor')

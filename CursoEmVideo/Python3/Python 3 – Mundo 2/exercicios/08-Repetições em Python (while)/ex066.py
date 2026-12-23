@@ -4,9 +4,9 @@
 # e qual foi a soma entre elas (desconsiderando o flag).
 soma = quant = 0
 while True:
-    n = int(input('Digite um valor (999 para parar): '))
-    if n == 999:
+    numero = int(input('Digite um valor (999 para parar): '))
+    if numero == 999:
         break
-    soma += n
+    soma += numero
     quant += 1
 print(f'A quantidade de números digitado foi {quant} e a soma entre eles foi {soma}')
