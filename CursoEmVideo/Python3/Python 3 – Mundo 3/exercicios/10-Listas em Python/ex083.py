@@ -3,16 +3,16 @@
 # na ordem correta.
 exp = str(input('Digite a expressão: '))
 pilha = list()
-for par in exp:
-    if par == '(':
-        pilha.append(par)
-    elif par == ')':
+for parenteses in exp:
+    if parenteses == '(':
+        pilha.append(parenteses)
+    elif parenteses == ')':
         if len(pilha) > 0:
             pilha.pop()
         else:
-            pilha.append(par)
+            pilha.append(parenteses)
             break
 if len(pilha) == 0:
     print('Expressão Correto')
 else:
-    print('expressão Incorreta')
+    print('Expressão Incorreta')
