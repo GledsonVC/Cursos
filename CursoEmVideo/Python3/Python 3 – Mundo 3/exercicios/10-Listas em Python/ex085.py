@@ -13,3 +13,15 @@ listaNum[1].sort()
 print('-='*30)
 print(f'Os valores pares digitados foram: {listaNum[0]}')
 print(f'Os valores ímpares digitados foram: {listaNum[1]}')
+
+## treinando a logica novamente
+numeros = list()
+for _ in range(2):
+    numeros.append([])
+for numero in range(7):
+    valor = int(input(f'Digite o {numero+1}° valor: '))
+    if valor % 2 == 0:
+        numeros[0].append(valor)
+    else:
+        numeros[1].append(valor)
+print(numeros)

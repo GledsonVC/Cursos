@@ -27,3 +27,22 @@ for q in range(0, qtdJogos):
     print(f'Jogo {q + 1}:{listaDeJogos[q]}')
     sleep(0.5)
 print('{:=^30}'.format('   BOA SORTE   '))
+
+## treinando a logica novamente
+from random import randint
+
+sorteia_cartela = int(input('Quantos jogos vc quer sortear? '))
+jogos = []
+
+for sorteio in range(sorteia_cartela):
+    cartela = []
+    for jogo in range(6):
+        while True:
+            numero = randint(1,60)
+            print('teste')
+            if numero not in (cartela):
+                cartela.append(numero)
+                break
+    cartela.sort()
+    jogos.append(cartela)
+print(jogos)
