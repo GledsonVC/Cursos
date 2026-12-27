@@ -49,8 +49,6 @@ for linha in range(len(matriz3X3)):
         if linha == 1: ## se linha0 e coluna 0 já atribui valor se não compara
             if coluna == 0 or maior_valor_segunda_linha < matriz3X3[linha][coluna]:
                 maior_valor_segunda_linha = matriz3X3[linha][coluna]
-
-
 print(soma_valores_pares)
 print(soma_terceira_coluna)
 print(maior_valor_segunda_linha)

@@ -17,10 +17,7 @@ for q in range(0, qtdJogos):
             num = randint(1, 60)
             if num not in jogo:
                 break
-        if c == 0:
-            jogo.append(num)
-        else:
-            jogo.append(num)
+        jogo.append(num)
     listaDeJogos.append(jogo[:])
     listaDeJogos[q].sort()
     jogo.clear()
@@ -39,10 +36,9 @@ for sorteio in range(sorteia_cartela):
     for jogo in range(6):
         while True:
             numero = randint(1,60)
-            print('teste')
             if numero not in (cartela):
-                cartela.append(numero)
                 break
+        cartela.append(numero)
     cartela.sort()
     jogos.append(cartela)
 print(jogos)

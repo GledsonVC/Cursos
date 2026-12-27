@@ -24,4 +24,6 @@ for numero in range(7):
         numeros[0].append(valor)
     else:
         numeros[1].append(valor)
-print(numeros)
+numeros.sort()
+print(f'Os números impares digitados foram {numeros[0]}')
+print(f'Os números pares digitados foram {numeros[1]}')

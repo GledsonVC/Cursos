@@ -15,8 +15,7 @@ matriz3X3 = list()
 for linha in range(3):
     matriz_linha = []
     for coluna in range(3):
-        valor = int(input(f'Digite o valor para matriz na posição {linha+1}x{coluna+1}: '))
-        matriz_linha.append(valor)
+        matriz_linha.append(int(input(f'Digite o valor para matriz na posição {linha+1}x{coluna+1}: ')))        
     matriz3X3.append(matriz_linha)
 for linha in range(len(matriz3X3)):
     for coluna in range(len(matriz3X3[linha])):
