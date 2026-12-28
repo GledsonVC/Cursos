@@ -7,7 +7,7 @@ from time import sleep
 jogador = dict()
 print('Valores sorteados:')
 for c in range(1, 5):
-    jogador[f'jogador{c}'] = randint(1, 6)
+    jogador[f'jogador-{c}'] = randint(1, 6)
 for k, v in jogador.items():
     sleep(0.5)
     print(f'    O {k} tirou: {v}')

@@ -1,9 +1,8 @@
 # Aprimore o desafio 93 para que ele funcione com vários jogadores, incluindo um sistema de visualização
 # de detalhes do aproveitamento de cada jogador.
-jogador = dict()
 time = list()
 while True:
-    jogador.clear()
+    jogador = dict()
     jogador['nome'] = str(input('nome: ')).strip().upper()
     partida = int(input(f'Quantas partidas o {jogador["nome"]} jogou: '))
     jogo = list()

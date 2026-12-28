@@ -42,4 +42,5 @@ for c in pessoas:
         for k, v in c.items():
             print(f'{k} = {v};', end=' ')
         print()
+print(pessoas)
 print('<<<ENCERRADO>>>')
