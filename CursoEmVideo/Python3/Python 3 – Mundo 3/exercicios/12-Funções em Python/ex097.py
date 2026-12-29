@@ -14,6 +14,16 @@ def escreva(a):
     print(f'   {a}')
     print('~' * t)
 
-
+#
 x = str(input('Digite uma mensagem: '))
 escreva(x)
+
+## feito outra vez treinando
+def escreva(msg):
+    print(f'~'*(len(msg)+4))
+    print('  {:^}  '.format(msg))
+    print(f'~'*(len(msg)+4))
+
+
+escreva('Olá, Mundo!')
+escreva('Gledson')

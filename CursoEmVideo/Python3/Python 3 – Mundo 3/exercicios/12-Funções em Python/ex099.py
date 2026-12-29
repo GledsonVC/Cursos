@@ -25,3 +25,11 @@ maior(4, 7, 0)
 maior(1, 2)
 maior(6)
 maior()
+
+## treinando fiz assim novamentedef maior(* valores):
+def maior(* valores):
+    maior = int()
+    for cont in range(len(valores)):
+        if cont == 0 or maior < valores[cont]:
+            maior = valores[cont]
+    print(f'Dentre os valores {valores}, o maior é {maior}')

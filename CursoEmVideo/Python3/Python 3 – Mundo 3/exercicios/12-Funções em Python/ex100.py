@@ -10,7 +10,7 @@ def sorteia(lista):
     for i in range(0, 5):
         sleep(0.5)
         num = randint(0, 10)
-        print(num, end=' ')
+        print(num, end=' ', flush=True)
         lista.append(num)
     print('PRONTO!')
 
@@ -26,3 +26,20 @@ def somaPar(lista):
 numeros = list()
 sorteia(numeros)
 somaPar(numeros)
+
+
+## treinando novamente fiz assim
+def sorteia(numeros):
+    while True:
+        numero = randint(0,9)
+        if numero not in numeros and numero%2 == 1:
+            numeros.append(numero)
+        if len(numeros) == 5:
+            break 
+
+def somaPar(numeros):
+    soma = int()
+    for numero in numeros:
+        if numero % 2 == 0:
+            soma += numero
+    print(f'A soma entre os números {numeros} é {soma}')
