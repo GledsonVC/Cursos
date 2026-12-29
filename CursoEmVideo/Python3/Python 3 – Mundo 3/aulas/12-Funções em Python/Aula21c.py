@@ -8,6 +8,6 @@ def funcao():
 
 n1 = 2    # Variavel global
 n2 = 2
-print(f'n1 fora vale{n1} e n2 vale {n2}')
+print(f'n1 fora vale: {n1} e n2 vale: {n2}')
 funcao()
-print(f'Depois da função n2 fora agora é {n2}')
+print(f'Depois da função n2 fora agora é: {n2}')
