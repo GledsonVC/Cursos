@@ -23,3 +23,28 @@ def fatorial(n, show=False):
 
 print(fatorial(5, show=True))
 help(fatorial)
+
+##Feito novamente para treinar
+def fatorial(numero, show=False):
+    """Calcula fatorial de um número e imprime  a sua conta feita opcional.
+
+    Args:
+        numero (int): Numero a ser calculado o fatorial
+        show (False|True, optional): Mostra ou não a conta '3 x 2 x 1 = 6'.
+
+    Returns:
+        int: Resultado do fatorial
+    """
+    fat = 1
+    for cont in range(numero, 0, -1):
+        if show:
+            print(f'{cont}', end='')
+            if cont != 1:
+                print(f' x ', end='')
+            else:
+                print(f' = ', end='')
+        fat *= cont
+    return fat
+
+
+print(fatorial(10))

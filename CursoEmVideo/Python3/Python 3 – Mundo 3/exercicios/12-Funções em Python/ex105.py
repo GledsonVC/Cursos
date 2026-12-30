@@ -10,12 +10,15 @@
 # Adicione também as docstrings dessa função para consulta pelo desenvolvedor.
 
 
-def notas(* n, sit = False):
-    """
-    ->Função para analisar notas e situações de vários alunos.
-    :param n: uma ou mais notas dos alunos (aceita várias)
-    :param sit: valor opcional, indicando se deve ou não adcionar a situação
-    :return: dicionário com várias informações sobre a situação da turma
+def notas(*n, sit = False):
+    """Função para analisar notas e situações de vários alunos
+
+    Args:
+        n (int):  uma ou mais notas dos alunos (aceita várias) 
+        sit (bool, optional): valor opcional, indicando se deve ou não adcionar a situação. Defaults to False.
+
+    Returns:
+        dict: dicionário com várias informações sobre a situação da turma
     """
     turma = dict()
     print('-'*20)
@@ -23,7 +26,7 @@ def notas(* n, sit = False):
     turma['maior'] = max(n)
     turma['menor'] = min(n)
     turma['média'] = sum(n)/len(n)
-    if sit == True:
+    if sit:
         if turma['média'] >= 7:
             turma['situação'] = 'BOA'
         elif  turma['média'] >=5:

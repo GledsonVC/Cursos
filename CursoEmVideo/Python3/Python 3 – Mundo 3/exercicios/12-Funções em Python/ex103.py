@@ -14,3 +14,18 @@ def ficha(n , g):
 nome = str(input('Nome do jogador: '))
 gol = str(input(f'Número de Gols: '))
 ficha(nome, gol)
+
+
+## feito novamente para treinar
+def ficha(nome, gols):
+    if nome.strip() == '':
+        nome = 'Desconhecido'
+    if gols.isnumeric():
+        gols = int(gols)
+    else:
+        gols = 0
+    return f'O jogador {nome.strip().title()} marcou {gols} gols.'
+
+nome = str(input('Nome do jogador: '))
+gols = str(input(f'Quantos gols? '))
+print(ficha(nome, gols))
