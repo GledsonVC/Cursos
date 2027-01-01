@@ -1,0 +1,87 @@
+# ==========================================
+# Sistema Operacional e Editores (VS Code)
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# Variáveis de Ambiente e Logs
+# ==========================================
+.env
+.env.*
+!.env.example
+*.log
+
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+env/
+ENV/
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# ==========================================
+# C e C++
+# ==========================================
+# Arquivos objeto e bibliotecas compiladas
+*.o
+*.obj
+*.lo
+*.la
+*.al
+*.libs
+*.a
+*.lib
+*.dll
+*.dylib
+
+# Executáveis e pastas de build
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+
+# ==========================================
+# JavaScript / Node.js
+# ==========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm
+.cache/
+
+# ==========================================
+# PHP
+# ==========================================
+vendor/
+composer.phar
+.phpunit.result.cache
+
+# ==========================================
+# HTML / CSS (Pré-processadores e Maps)
+# ==========================================
+.sass-cache/
+*.css.map
+*.js.map
